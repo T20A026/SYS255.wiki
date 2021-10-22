@@ -1,1 +1,1 @@
-Welcome to the SYS255 wiki!
+HEHE LOAF GO BRRRRRRRRRR
