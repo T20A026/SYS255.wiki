@@ -1,0 +1,1 @@
+First you must install libraries and requirements, along with making a home user directory with: sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd. After this completes run: realm join --user=_your-domain-admin-username@yourdomain.local yourdomain.local_ with the correct credentials
