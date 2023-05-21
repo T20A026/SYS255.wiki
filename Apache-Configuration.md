@@ -1,4 +1,4 @@
-## Appache we server configuration
+## Apache web server configuration
 
 **Note this example is assuming you are using Debian Server**
 
