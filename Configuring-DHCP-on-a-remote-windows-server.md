@@ -1,5 +1,3 @@
-First you must go the the server you wish to install the DHCP role too. In out case this was the FS01 server. While that is installing after adding the role, if you are installing on a server not the one you are currently accessing, you need to add the Remote management tools package for DHCP on the control server. Next follow the prompts to configure the DHCP server settings adding a start and end range for the client IP's and then configuring the DNS server as our DNS, or as a loopback if this service is getting installed on the DNS server. Also configure the firewall as the gateway address. Finally enable DHCP on the workstation and then release and renew to grab a fresh lease from the DHCP server.
-
 # Installing DHCP services on a windows server
 
 ## Before Installation
@@ -14,3 +12,5 @@ Windows Remote management tools can be installed from Microsoft as a .msi file, 
 
 Microsoft has very good comprehensive installation documentation for DHCP services on windows server
 [You can find them here](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/install-configure-dhcp-server-workgroup)
+
+DHCP helper configurations vary between network switching vendors, and will be required for use across multiple subnets
